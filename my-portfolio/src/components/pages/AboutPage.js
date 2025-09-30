@@ -7,7 +7,8 @@ const AboutPage = () => (
       <div className="flex flex-col md:flex-row gap-8 items-start">
 
         <div className="w-32 h-32 rounded-full overflow-hidden flex-shrink-0 mx-auto">
-       <img src="/profile.jpg" alt="Your Name" className="w-full h-full object-cover"/>
+       <img src="/git branch
+.jpg" alt="Your Name" className="w-full h-full object-cover"/>
         </div>
 
         <div className="flex-1">
